@@ -42,3 +42,14 @@ Guildrun Demo 的繁體中文化補強模組。
 ## 授權
 
 MIT
+
+---
+
+## 🌐 Guildrun MOD 生態系
+
+| 倉庫 | 用途 |
+|---|---|
+| [Guildrun-MOD-Core](https://github.com/alexanderedm/Guildrun-MOD-Core) | 模組核心 (必須先裝) |
+| [Guildrun-MOD-TraditionalChinese](https://github.com/alexanderedm/Guildrun-MOD-TraditionalChinese) ← 本倉庫 | 繁中補強 |
+| [Guildrun-MOD-Tools](https://github.com/alexanderedm/Guildrun-MOD-Tools) | 遊戲內控制台 + 一鍵動作 |
+| [Guildrun-SaveEditor](https://github.com/alexanderedm/Guildrun-SaveEditor) | Python 存檔編輯器 |
